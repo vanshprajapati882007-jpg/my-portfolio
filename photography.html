@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Photography – Vansh Prajapati</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <nav>
+    <b>Vansh Prajapati</b>
+    <div>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="page">
+    <a class="back" href="index.html#work">← Back to my work</a>
+    <h1 class="ptitle">Photography</h1>
+    <p class="sub">Tap any image to view it larger.</p>
+
+    <!-- ADD A PHOTO: put the image in images/photos/ then copy one <button class="ph"> block and change the file name. -->
+      <div class="masonry">
+          <button class="ph" aria-label="Open: Sunset silhouette with a street lamp and palm trees">
+            <img loading="lazy" src="images/photos/photo-01.jpg" alt="Sunset silhouette with a street lamp and palm trees">
+          </button>
+          <button class="ph" aria-label="Open: Sun over a lake framed by trees">
+            <img loading="lazy" src="images/photos/photo-02.jpg" alt="Sun over a lake framed by trees">
+          </button>
+          <button class="ph" aria-label="Open: Pink bougainvillea flowers against a blue sky">
+            <img loading="lazy" src="images/photos/photo-03.jpg" alt="Pink bougainvillea flowers against a blue sky">
+          </button>
+          <button class="ph" aria-label="Open: Tree and lake under a blue sky">
+            <img loading="lazy" src="images/photos/photo-04.jpg" alt="Tree and lake under a blue sky">
+          </button>
+          <button class="ph" aria-label="Open: Neem tree with green leaves in the sunlight">
+            <img loading="lazy" src="images/photos/photo-05.jpg" alt="Neem tree with green leaves in the sunlight">
+          </button>
+          <button class="ph" aria-label="Open: Palm leaves against a blue sky with white clouds">
+            <img loading="lazy" src="images/photos/photo-06.jpg" alt="Palm leaves against a blue sky with white clouds">
+          </button>
+      </div>
+  </main>
+
+  <footer>© 2026 Vansh Prajapati. Designed and built by me.</footer>
+</div>
+
+<!-- Big image viewer (don't remove) -->
+<div id="lb" hidden role="dialog" aria-label="Image preview">
+  <button type="button">Close</button>
+  <img alt="">
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
