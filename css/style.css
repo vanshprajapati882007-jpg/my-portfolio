@@ -1,13 +1,15 @@
 /* PORTFOLIO STYLES. Colors are at the top; everything else below. */
 
-/* ===== COLORS & FONTS: change them here (inside :root) ===== */
+/* ===== COLORS & FONTS: change them here (inside :root) =====
+   Midnight theme is set in 3 places (light block, dark @media block, data-theme="dark" block).
+   Change the same values in all 3 to change the theme. Page background gradient is in the body rule. */
 :root {
-  --bg:#eef1f6;
-  --surface:#fff;
-  --ink:#13161f;
-  --mute:#566074;
-  --line:#d5dbe6;
-  --blue:#2b4eff;
+  --bg:#0b0d14;
+  --surface:#151925;
+  --ink:#f5f6fa;
+  --mute:#a3abbd;
+  --line:#252b3b;
+  --blue:#6f86ff;
   --pink:#ff3d81;
   --yellow:#ffc928;
   --green:#12b886;
@@ -16,27 +18,27 @@
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
-  color-scheme:light
+  color-scheme:dark
 }
 
 @media (prefers-color-scheme:dark) {
   :root:not([data-theme="light"]) {
-    --bg:#0f121a;
-    --surface:#181c27;
-    --ink:#f2f4fa;
-    --mute:#9aa4ba;
-    --line:#2a3042;
+    --bg:#0b0d14;
+    --surface:#151925;
+    --ink:#f5f6fa;
+    --mute:#a3abbd;
+    --line:#252b3b;
     --blue:#6f86ff;
     color-scheme:dark
   }
 }
 
 :root[data-theme="dark"] {
-  --bg:#0f121a;
-  --surface:#181c27;
-  --ink:#f2f4fa;
-  --mute:#9aa4ba;
-  --line:#2a3042;
+  --bg:#0b0d14;
+  --surface:#151925;
+  --ink:#f5f6fa;
+  --mute:#a3abbd;
+  --line:#252b3b;
   --blue:#6f86ff;
   color-scheme:dark
 }
@@ -52,7 +54,7 @@ html {
 
 body {
   margin:0;
-  background:var(--bg);
+  background:linear-gradient(135deg,#1a1033,#0b0d14) fixed;
   color:var(--ink);
   font-family:var(--body);
   line-height:1.6;
